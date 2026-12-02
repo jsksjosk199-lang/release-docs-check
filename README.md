@@ -49,4 +49,8 @@ The parser covers single-line inline links and images, full and collapsed refere
 
 Checks for anchors in Markdown cover ordinary GitHub-style heading IDs and `a` names or IDs. Complex CommonMark containers, multiline constructs, generated routes, extensionless site links, browser rendering, non-Markdown fragments, and image decoding are outside the checks.
 
+## Related checks
+
+- [Artifact Acceptance](https://github.com/jsksjosk199-lang/artifact-acceptance) — Check that all promised files are present in the release bundle and record their hashes.
+
 Run the tests with `python -m unittest discover -s tests`. Git is required for the revision-mode test.
